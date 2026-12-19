@@ -1,0 +1,3 @@
+module UPTIME-MONITOR
+
+go 1.27.5
