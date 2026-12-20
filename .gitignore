@@ -10,6 +10,7 @@ training/sol.go
 .pub.pub
 
 
+
 # Terraform
 .terraform/
 *.tfstate
