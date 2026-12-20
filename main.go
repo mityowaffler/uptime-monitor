@@ -9,7 +9,7 @@ func main() {
 	websites := []string{
 		"https://www.google.com",
 		"https://www.github.com",
-		"http://pornhub.com",
+		"https://www.pornhub.com",
 		"https://this-site-does-not-exist-12345.com",
 	} // vutre vuv funkciq ne se deklarira pulniq type za ulesnenie
 

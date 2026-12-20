@@ -5,6 +5,10 @@
 *.key
 *.tfvars
 !*.tfvars.example
+training/sol.go
+.pub
+.pub.pub
+
 
 # Terraform
 .terraform/
